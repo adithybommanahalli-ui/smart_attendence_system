@@ -2,6 +2,12 @@
 
 A Flask application for registering students, recording attendance and exporting reports. It uses SQLAlchemy for storage and provides both camera-assisted and manual check-in.
 
+## Illustrated walkthrough
+
+[![Record a manual check-in and export a report](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/smart_attendence_system/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/smart_attendence_system/main/docs/walkthrough.mp4)
+
 ## Run a local demo
 
 Use Python 3 in an isolated test environment. From the repository root, enter the application directory and create a virtual environment.
